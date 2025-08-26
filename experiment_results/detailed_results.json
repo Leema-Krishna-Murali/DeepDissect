@@ -1,0 +1,1877 @@
+{
+  "config": {
+    "vocab_size": 1000,
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 6,
+    "ablation_percentages": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ]
+  },
+  "critical_units": {
+    "embeddings": [],
+    "layer_0": [],
+    "layer_1": [],
+    "layer_2": [
+      6,
+      76,
+      78,
+      81,
+      90,
+      103,
+      112
+    ],
+    "layer_3": [
+      3,
+      6,
+      31,
+      78,
+      80,
+      81,
+      82,
+      88,
+      103
+    ],
+    "layer_4": [
+      3,
+      6,
+      18,
+      31,
+      38,
+      72,
+      81,
+      82,
+      83,
+      85,
+      88,
+      100,
+      103,
+      105,
+      122
+    ],
+    "layer_5": [
+      3,
+      6,
+      7,
+      15,
+      16,
+      17,
+      20,
+      29,
+      33,
+      34,
+      35,
+      45,
+      47,
+      56,
+      59,
+      64,
+      72,
+      74,
+      80,
+      81,
+      82,
+      83,
+      86,
+      87,
+      88,
+      90,
+      98,
+      99,
+      100,
+      103,
+      105,
+      113,
+      118,
+      122
+    ]
+  },
+  "lesion_results": [
+    {
+      "lesion_type": "baseline",
+      "lesioned_layer": null,
+      "lesioned_units": [],
+      "accuracy": 1.0,
+      "loss": 0.00032616973112453707
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        90
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.0003358232615937595
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        112
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.0003380514272066648
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        81
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.000334369594384043
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        90
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.0003360948703630129
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        90
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.00033607217483222485
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        112
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.00033820611406554235
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        90
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.00033568429807928624
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        76
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.00034225458603032166
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        112
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.00033866622379719047
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        90
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.00033519727003294975
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        81,
+        112,
+        103
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.00036921138780598994
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        78,
+        90,
+        81
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.0003558873677320662
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        78,
+        90,
+        103
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.00036452952917898074
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        6,
+        90,
+        112
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.00035781640053755837
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        112,
+        76,
+        103
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.0003722855481100851
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        78,
+        103,
+        6,
+        76,
+        90
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.00039219934205902973
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        76,
+        90,
+        6,
+        112,
+        103
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.0003972485847043572
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        81,
+        112,
+        90,
+        103,
+        76
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.0003926349527318962
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        6,
+        76,
+        78,
+        90,
+        81
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.00038294101250357926
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        112,
+        81,
+        6,
+        76,
+        103
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.00039555034982186044
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        112,
+        103,
+        90,
+        76,
+        81,
+        6
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.0004087045808773837
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        90,
+        76,
+        103,
+        78,
+        6,
+        81
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.00040343332511838526
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        6,
+        76,
+        78,
+        90,
+        103,
+        112
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.00040810249902278883
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        81,
+        103,
+        78,
+        112,
+        76,
+        90
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.0004037558783238637
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_2",
+      "lesioned_units": [
+        81,
+        6,
+        90,
+        103,
+        76,
+        78
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.0004038878678329638
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        80
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.0003412734677112894
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        3
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.0003291667944722576
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        6
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.00033748315308912424
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        78
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.00033502219139336376
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        3
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.00032861238196346676
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        80,
+        3
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.0003433387728364323
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        31,
+        88
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.0003354755544933141
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        103,
+        88
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.0003400251571292756
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        80,
+        31
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.00034758679430524353
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        82,
+        88
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.0003493995245662518
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        6,
+        88,
+        31,
+        78
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.0003562994470485137
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        81,
+        103,
+        88,
+        3
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.0003470485580692184
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        31,
+        81,
+        78,
+        88
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.0003491914039841504
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        88,
+        80,
+        81,
+        78
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.0003608713204812375
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        103,
+        3,
+        78,
+        88
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.0003535226387612056
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        81,
+        80,
+        31,
+        3,
+        78,
+        103
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.0003817528959189076
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        103,
+        88,
+        78,
+        3,
+        6,
+        31
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.0003742949020306696
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        88,
+        103,
+        82,
+        3,
+        6,
+        31
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.00038266800129349576
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        103,
+        31,
+        88,
+        78,
+        81,
+        3
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.0003633355690908502
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        3,
+        78,
+        81,
+        6,
+        31,
+        103
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.00037536598756560124
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        103,
+        82,
+        3,
+        6,
+        88,
+        78,
+        80,
+        31
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.00042018159001599997
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        88,
+        80,
+        103,
+        81,
+        31,
+        78,
+        6,
+        82
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.00042188563929812517
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        78,
+        88,
+        80,
+        6,
+        103,
+        81,
+        31,
+        3
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.0004043262706545647
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        6,
+        80,
+        82,
+        78,
+        31,
+        88,
+        3,
+        103
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.00042123340244870633
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_3",
+      "lesioned_units": [
+        80,
+        88,
+        82,
+        6,
+        78,
+        103,
+        81,
+        31
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.00042096717334061395
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        83
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.0003368024308656459
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        103
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.0003309029680167441
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        83
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.0003369008854861022
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        81
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.00033195039395650383
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        82
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.0003573036410671193
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        122,
+        72,
+        31
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.00036472914962359937
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        100,
+        31,
+        85
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.00034842117747757584
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        81,
+        31,
+        103
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.0003427301926421933
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        81,
+        3,
+        72
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.0003545300005498575
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        100,
+        82,
+        122
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.00037993448677298147
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        122,
+        103,
+        81,
+        105,
+        88,
+        18,
+        82
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.00039482771899201907
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        3,
+        18,
+        83,
+        85,
+        72,
+        6,
+        82
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.00041808503192442004
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        6,
+        83,
+        82,
+        3,
+        18,
+        81,
+        88
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.0003996530658696429
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        6,
+        82,
+        103,
+        38,
+        72,
+        85,
+        81
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.0004136942789045861
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        88,
+        6,
+        72,
+        122,
+        83,
+        81,
+        103
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.0004014018513771589
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        88,
+        100,
+        103,
+        82,
+        83,
+        3,
+        6,
+        31,
+        72,
+        81,
+        18
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.0004623681707016658
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        31,
+        100,
+        6,
+        81,
+        103,
+        88,
+        82,
+        18,
+        72,
+        83,
+        3
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.00046190214379748795
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        3,
+        72,
+        103,
+        122,
+        38,
+        105,
+        85,
+        81,
+        6,
+        82,
+        88
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.00044959704337088624
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        81,
+        85,
+        88,
+        18,
+        100,
+        103,
+        6,
+        122,
+        38,
+        72,
+        83
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.0004297757031963556
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        82,
+        85,
+        18,
+        31,
+        122,
+        38,
+        88,
+        105,
+        72,
+        3,
+        100
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.0004484567598410649
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        122,
+        38,
+        88,
+        83,
+        18,
+        6,
+        82,
+        72,
+        105,
+        103,
+        31,
+        100,
+        85
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.0004899262848994113
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        105,
+        38,
+        31,
+        81,
+        82,
+        6,
+        103,
+        100,
+        122,
+        18,
+        88,
+        72,
+        83
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.0004937343628625968
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        38,
+        3,
+        88,
+        81,
+        122,
+        105,
+        85,
+        82,
+        100,
+        18,
+        6,
+        72,
+        83
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.00048164519375859527
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        88,
+        31,
+        85,
+        38,
+        122,
+        18,
+        6,
+        3,
+        103,
+        105,
+        82,
+        81,
+        72
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.0004642450339815696
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_4",
+      "lesioned_units": [
+        18,
+        6,
+        38,
+        72,
+        81,
+        122,
+        31,
+        85,
+        88,
+        103,
+        82,
+        100,
+        3
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.0004712596246463363
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        72,
+        105,
+        80
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.000434141441473912
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        83,
+        29,
+        103
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.00037383241760835517
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        16,
+        34,
+        59
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.0004046870844831574
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        90,
+        87,
+        17
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.00042193774697807385
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        90,
+        3,
+        72
+      ],
+      "ablation_percentage": 0.1,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.0004292000821806141
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        29,
+        103,
+        87,
+        83,
+        113,
+        105,
+        33,
+        80
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.0005105241907585878
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        88,
+        87,
+        20,
+        83,
+        29,
+        64,
+        3,
+        81
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.0004422448419063585
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        82,
+        59,
+        16,
+        122,
+        98,
+        118,
+        86,
+        34
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.0007633724017068744
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        98,
+        29,
+        33,
+        6,
+        105,
+        34,
+        64,
+        15
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.0007486511731258361
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        20,
+        64,
+        33,
+        47,
+        59,
+        45,
+        83,
+        87
+      ],
+      "ablation_percentage": 0.25,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.000408208886256034
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        98,
+        34,
+        122,
+        82,
+        15,
+        113,
+        64,
+        81,
+        56,
+        33,
+        6,
+        86,
+        45,
+        20,
+        59,
+        100,
+        29
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.0016909888872760348
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        87,
+        20,
+        122,
+        74,
+        100,
+        82,
+        45,
+        6,
+        47,
+        33,
+        118,
+        15,
+        59,
+        7,
+        113,
+        3,
+        98
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.0014336343883769587
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        83,
+        64,
+        33,
+        90,
+        80,
+        20,
+        7,
+        98,
+        88,
+        74,
+        100,
+        103,
+        87,
+        29,
+        35,
+        16,
+        3
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.0009644374149502255
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        74,
+        34,
+        33,
+        122,
+        113,
+        90,
+        17,
+        15,
+        83,
+        3,
+        16,
+        88,
+        45,
+        29,
+        80,
+        35,
+        86
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.0011353821610100567
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        45,
+        72,
+        15,
+        16,
+        87,
+        56,
+        118,
+        113,
+        103,
+        7,
+        64,
+        59,
+        122,
+        99,
+        80,
+        98,
+        86
+      ],
+      "ablation_percentage": 0.5,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.0015900579128356185
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        118,
+        59,
+        7,
+        87,
+        90,
+        99,
+        83,
+        72,
+        34,
+        122,
+        82,
+        3,
+        6,
+        64,
+        47,
+        56,
+        15,
+        105,
+        88,
+        100,
+        98,
+        17,
+        103,
+        113,
+        80
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.003602558295824565
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        33,
+        74,
+        82,
+        47,
+        81,
+        72,
+        34,
+        59,
+        100,
+        103,
+        56,
+        15,
+        86,
+        113,
+        118,
+        20,
+        87,
+        98,
+        29,
+        80,
+        17,
+        64,
+        90,
+        45,
+        6
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.0033930943463928998
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        82,
+        99,
+        122,
+        83,
+        33,
+        45,
+        16,
+        105,
+        64,
+        7,
+        88,
+        87,
+        86,
+        56,
+        15,
+        100,
+        118,
+        6,
+        35,
+        90,
+        72,
+        20,
+        17,
+        59,
+        47
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.0030722888332093135
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        15,
+        80,
+        81,
+        45,
+        122,
+        118,
+        72,
+        20,
+        16,
+        83,
+        64,
+        29,
+        103,
+        105,
+        74,
+        82,
+        88,
+        33,
+        86,
+        47,
+        98,
+        99,
+        34,
+        100,
+        59
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.00274528131558327
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        6,
+        74,
+        122,
+        17,
+        33,
+        86,
+        88,
+        34,
+        35,
+        45,
+        3,
+        105,
+        16,
+        80,
+        47,
+        7,
+        83,
+        87,
+        82,
+        99,
+        103,
+        15,
+        20,
+        59,
+        29
+      ],
+      "ablation_percentage": 0.75,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.0023428004133165814
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        83,
+        35,
+        87,
+        34,
+        113,
+        118,
+        88,
+        80,
+        81,
+        7,
+        6,
+        16,
+        17,
+        90,
+        103,
+        99,
+        33,
+        59,
+        56,
+        29,
+        105,
+        72,
+        20,
+        86,
+        15,
+        74,
+        82,
+        98,
+        64,
+        3
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 0,
+      "accuracy": 1.0,
+      "loss": 0.0053517619671765715
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        80,
+        113,
+        81,
+        6,
+        29,
+        47,
+        118,
+        105,
+        3,
+        20,
+        34,
+        88,
+        16,
+        33,
+        87,
+        35,
+        15,
+        90,
+        64,
+        45,
+        86,
+        7,
+        100,
+        56,
+        82,
+        74,
+        17,
+        72,
+        99,
+        122
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 1,
+      "accuracy": 1.0,
+      "loss": 0.005161998866242357
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        99,
+        6,
+        103,
+        113,
+        7,
+        122,
+        35,
+        80,
+        56,
+        98,
+        47,
+        86,
+        82,
+        90,
+        34,
+        15,
+        87,
+        3,
+        100,
+        105,
+        74,
+        81,
+        29,
+        17,
+        118,
+        20,
+        83,
+        45,
+        88,
+        16
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 2,
+      "accuracy": 1.0,
+      "loss": 0.005467982045956887
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        90,
+        17,
+        122,
+        99,
+        34,
+        87,
+        35,
+        29,
+        105,
+        88,
+        118,
+        7,
+        72,
+        82,
+        15,
+        83,
+        80,
+        20,
+        45,
+        100,
+        64,
+        113,
+        86,
+        81,
+        6,
+        56,
+        16,
+        103,
+        74,
+        98
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 3,
+      "accuracy": 1.0,
+      "loss": 0.006538614208693616
+    },
+    {
+      "lesion_type": "ablation",
+      "lesioned_layer": "layer_5",
+      "lesioned_units": [
+        34,
+        16,
+        45,
+        105,
+        88,
+        82,
+        64,
+        59,
+        103,
+        80,
+        90,
+        98,
+        83,
+        87,
+        81,
+        35,
+        100,
+        118,
+        86,
+        6,
+        29,
+        56,
+        74,
+        72,
+        113,
+        3,
+        17,
+        122,
+        33,
+        7
+      ],
+      "ablation_percentage": 0.9,
+      "trial": 4,
+      "accuracy": 1.0,
+      "loss": 0.004570888544549234
+    }
+  ]
+}
